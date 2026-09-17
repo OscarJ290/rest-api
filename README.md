@@ -9,7 +9,7 @@ Built by **Oscar J. Villa García** · [ojviga@gmail.com](mailto:ojviga@gmail.co
 ## 🚀 Quick Start
 
 ```bash
-git clone https://github.com/oscarjvilla290/rest-api.git
+git clone https://github.com/oscarj290/rest-api.git
 cd rest-api && npm install && npm run dev
 ```
 
