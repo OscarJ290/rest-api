@@ -23,7 +23,7 @@ app.use((req, res) => res.status(404).json({ error: "Route not found" }));
 app.use(errorHandler);
 
 app.listen(PORT, () => {
-  console.log(`🚀 Server running at http://localhost:${PORT}`);
-  console.log(`📚 Swagger docs at http://localhost:${PORT}/docs`);
+  console.log(`Server running at http://localhost:${PORT}`);
+  console.log(`Swagger docs at http://localhost:${PORT}/docs`);
 });
 module.exports = app;
