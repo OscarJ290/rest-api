@@ -1,7 +1,7 @@
 {
   "name": "rest-api-portfolio",
   "version": "1.0.0",
-  "description": "REST API — Node.js, Express, JWT, Swagger",
+  "description": "Demo REST API with Node.js, Express, JWT and Swagger",
   "main": "src/index.js",
   "scripts": { "start": "node src/index.js", "dev": "nodemon src/index.js" },
   "author": "Oscar J. Villa García",
